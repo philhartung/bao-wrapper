@@ -290,7 +290,7 @@ stages:
 
 build:
   stage: build
-  image: node:26-bookworm@sha256:b355f0cc26c413eda7a4e04be3d14a992b5aa37ee2a5d772f626f01f77c47255
+  image: node:26-bookworm@sha256:6b66aa7127c32ec7d85f8848f27144d574d5a8dae9616489ade726b912329eae
   id_tokens:
     BAO_JWT_TOKEN:
       aud: https://vault.example.com
